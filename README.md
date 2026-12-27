@@ -1,6 +1,6 @@
 # 青简阅读 · 第二书包网
 
-[安装油猴脚本 v4.1.0](https://raw.githubusercontent.com/syyyh/jinghua/main/%E7%BD%91%E6%96%87/camtonic-reader.user.js) · [查看源码](./camtonic-reader.user.js)
+[安装油猴脚本 v4.1.0](https://raw.githubusercontent.com/syyyh/jinghua/main/%E7%BD%91%E6%96%87/camtonic-reader.user.js) · [查看源码](./网文/camtonic-reader.user.js)
 
 适用于 `https://www.camtonic.com/` 和 `https://camtonic.com/`，无需 uBlock Origin。
 
